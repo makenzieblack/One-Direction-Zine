@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>UP ALL NIGHT</title>
+        <link rel="stylesheet" href='styles.css'>
+    </head>
+    
+    <body>
+    <header>
+        <div class="home-cover">
+            <img src="images/onedirection3.jpg"
+                 alt="One Direction walking together">
+            
+            <h1> WE ARE <br> ONE DIRECTION</h1>
+        </div>
+        
+        <nav>
+    <a href="index.html">HOME</a>
+    <a href="page2.html">FANDOM</a>
+    <a href="page3.html">EXPERIENCE</a>
+    <a href="page4.html">IMPACT</a>
+
+    <details class="explore-dropdown">
+        <summary>EXPLORE</summary>
+        <a href="index.html">HOME</a>
+        <a href="page2.html">FANDOM</a>
+        <a href="page3.html">EXPERIENCE</a>
+        <a href="page4.html">IMPACT</a>
+    </details>
+</nav>
+        
+        </header>
+        
+        <main>
+        <section class="home-scrapbook">
+
+        <div class="photos-left">
+            <img src="images/harry-image.jpg" alt="Harry">
+            <img src="images/louis-image.jpg" alt="Louis">
+            <img src="images/liam-image.jpg" alt="Liam">
+        </div>
+    
+            <div class="home-story">
+            <h2>UP ALL NIGHT</h2>
+            <h3>A One Direction Zine</h3>
+
+            <div class="notebook-paper">
+                <h4>Growing Up a Directioner</h4>
+                <p>Imagine coming home from school in 2013, opening your laptop, and immediately checking Twitter or Tumblr for the latest One Direction updates. Maybe your bedroom walls were covered in posters, you had a favorite member, or you spent hours watching their interviews and music videos. For millions of fans around the world, being a Directioner was a huge part of growing up in the 2010s. One Direction was formed on the singing competition show The X Factor. The group consisted of Harry Styles, Niall Horan, Louis Tomlinson, Liam Payne, and Zayn Malik. Although they didn't win the competition, they quickly gained a huge following. As their popularity grew, so did their fanbase, known as the Directioners. What started as people supporting their favorite boy band eventually turned into an entire online community. </p>
+                <p>During the band's prime from 2012 to 2015, Directioners were all over the place. Fans created Twitter accounts dedicated to the band, posted edits on Tumblr, wrote fanfiction on Wattpad, and shared their favorite moments with each other. The fandom even developed its own inside jokes and traditions that only other fans would understand. One of the best things about this subculture was how easy it was to become part of it. There wasn't a membership or any special requirements. Whether you attended concerts, collected merchandise, or just listened to their music and interacted with other fans online, anyone could become a Directioner. 
+</p>
+                <p>Although One Direction went on a hiatus in 2016, the fandom never completely disappeared. Many of the teenagers who grew with the band are now adults who still listen to their music, share memories, and support the members' individual careers. Social media has changed, and the fandom looks different today, but the connections and memories are still important to many fans. I want this zine to take a deeper look at the prime of One Direction and the fan community that helped make the band a global hit.</p>
+            </div>
+        </div>
+
+        <div class="photos-right">
+            <img src="images/niall-image.jpg" alt="Niall">
+            <img src="images/zayn-image.jpg" alt="Zayn">
+        </div>
+
+            </section>
+
+<h2 class="album-title">OUR ALBUMS</h2>
+   <section class="album-collection">
+
+    <a href="https://open.spotify.com/album/6cunQQ7YZisYOoiFu2ywIq" target="_blank" rel="noopener">
+        <img src="images/up-all-night.jpg" alt="Up All Night">
+    </a>
+
+    <a href="https://open.spotify.com/album/2sWX3HYnZjPZ9MrH6MFsBt" target="_blank" rel="noopener">
+        <img src="images/take-me-home.jpg" alt="Take Me Home">
+    </a>
+
+    <a href="https://open.spotify.com/album/7p1fX8aUySrBdx4WSYspOu" target="_blank" rel="noopener">
+        <img src="images/midnight-memories.jpg" alt="Midnight Memories">
+    </a>
+
+    <a href="https://open.spotify.com/album/4gCNyS7pidfK3rKWhB3JOY" target="_blank" rel="noopener">
+        <img src="images/four.jpg" alt="Four">
+    </a>
+
+    <a href="https://open.spotify.com/album/1gMxiQQSg5zeu4htBosASY" target="_blank" rel="noopener">
+        <img src="images/made-in-the-am.jpg" alt="Made in the A.M.">
+    </a>
+
+</section>
+
+            
+    
+        
+        <section class="album-poll">
+
+    <h2>What's your favorite One Direction album?</h2>
+
+
+
+    <form id="album-vote">
+
+        <label>
+            <input type="radio" name="album" value="Up All Night" required>
+            Up All Night
+        </label>
+
+        <label>
+            <input type="radio" name="album" value="Take Me Home">
+            Take Me Home
+        </label>
+
+        <label>
+            <input type="radio" name="album" value="Midnight Memories">
+            Midnight Memories
+        </label>
+
+        <label>
+            <input type="radio" name="album" value="Four">
+            Four
+        </label>
+
+        <label>
+            <input type="radio" name="album" value="Made in the A.M.">
+            Made in the A.M.
+        </label>
+
+        <button type="submit">Cast your vote!</button>
+
+    </form>
+
+    <p id="vote-result" aria-live="polite"></p>
+
+</section>
+           </main>  
+    <footer class="zine-footer">
+    <p>Makenzie Black &bull; One Direction Zine</p>
+        </footer>
+    
+<script>
+    document.getElementById("album-vote").addEventListener("submit", function(event) {
+        event.preventDefault();
+        let album = document.querySelector('input[name="album"]:checked').value;
+document.getElementById("vote-result").textContent =
+        "You picked " + album + "! Thanks for voting!";});
+    
+</script>
+    </body>
+</html>

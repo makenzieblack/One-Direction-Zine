@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>THIS IS US</title>
+        <link rel="stylesheet" href='styles.css'>
+        <style> #music-player {border: none; display: block;}
+</style>
+    </head>
+    
+    <body> 
+    <header> 
+       <nav>
+    <a href="index.html">HOME</a>
+    <a href="page2.html">FANDOM</a>
+    <a href="page3.html">EXPERIENCE</a>
+    <a href="page4.html">IMPACT</a>
+
+    <details class="explore-dropdown">
+        <summary>EXPLORE</summary>
+        <a href="index.html">HOME</a>
+        <a href="page2.html">FANDOM</a>
+        <a href="page3.html">EXPERIENCE</a>
+        <a href="page4.html">IMPACT</a>
+    </details>
+</nav>
+        </header>
+    
+    
+<main>
+
+    <section class="experience-intro">
+        <h1>THIS<br>IS<br>US</h1>
+        <div class="laptop">
+            <img src="images/laptop.png" alt="Laptop">
+
+
+<div class="laptop-screen">
+
+    <h3>PLAYLIST</h3>
+
+    <button onclick="selectPlaylistSong(1)">
+        ▶ What Makes You Beautiful
+    </button>
+
+    <button onclick="selectPlaylistSong(2)">
+        ▶ Live While We're Young
+    </button>
+
+    <button onclick="selectPlaylistSong(3)">
+        ▶ Best Song Ever
+    </button>
+
+    <button onclick="selectPlaylistSong(4)">
+        ▶ Night Changes
+    </button>
+
+    <button onclick="selectPlaylistSong(5)">
+        ▶ Story of My Life
+    </button>
+
+    <button onclick="selectPlaylistSong(6)">
+        ▶ Kiss You
+    </button>
+
+    <button onclick="selectPlaylistSong(7)">
+        ▶ Drag Me Down
+    </button>
+
+    <iframe
+        id="music-player"
+        src="https://embed.music.apple.com/us/album/what-makes-you-beautiful/482734112?i=482734113"
+        width="100%"
+        height="175"
+        title="Apple Music Player"
+        allow="autoplay *; encrypted-media *"
+        style="border: none;">
+    </iframe>
+</div>
+
+<script>
+    function selectPlaylistSong(number) {
+        const songs = [
+            "https://embed.music.apple.com/us/album/what-makes-you-beautiful/482734112?i=482734113",
+            "https://embed.music.apple.com/us/album/live-while-were-young-single/563475530?i=563475531",
+            "https://embed.music.apple.com/us/album/best-song-ever-from-this-is-us-single/671067308?i=671067497",
+            "https://embed.music.apple.com/us/album/four/914559415?i=914559423",
+            "https://embed.music.apple.com/us/album/midnight-memories-deluxe-edition/695318295?i=695318302",
+            "https://embed.music.apple.com/us/album/kiss-you/574406654?i=574406658",
+            "https://embed.music.apple.com/us/album/drag-me-down/1040170924?i=1040171616"];
+document.getElementById("music-player").src = songs[number - 1];}
+    
+</script>
+
+        </div>
+    </section>
+    
+<section>
+        <section class="experience-content">
+
+
+<div class="experience-text-columns">
+
+    <div class="experience-text-left">
+
+        <h2>Life as a Directioner</h2>
+
+        <p>Being a Directioner in the early 2010s was more than just listening to One Direction's music. Fans spent a lot of their free time keeping up with the band, watching videos, going to concerts, and interacting with other fans. There was always something happening, whether it was a new music video, an interview, or a funny moment that everyone was talking about online. For many fans, keeping up with One Direction became part of their everyday routine. One of the most popular activities in the fandom was using social media. During the band's peak, platforms like Twitter and Tumblr were filled with One Direction content. Fans would spend hours scrolling through pictures, watching clips from interviews, and checking for updates about the members. There were even accounts dedicated to posting news about where the band was performing or what they were doing. Whenever something exciting happened, fans would immediately start talking about it online. Another huge part of the fandom was creating content. Fans made edits of their favorite members, created videos, drew pictures, and wrote stories about the band.</p>
+
+    </div>
+
+    <div class="experience-text-right">
+
+        <p>Fanfiction was especially popular during this time, with websites like Wattpad becoming places where people could write and read stories involving the members. Some fans wrote entire series that gained thousands of readers. Even though these stories were fictional, they gave fans another way to be creative and interact with the community. Concerts were another major part of being a Directioner. Seeing One Direction perform live was something many fans would try really hard to do. Concerts were filled with people singing along, holding signs, wearing merchandise, and taking pictures or videos to remember the experience. For fans who were able to attend, it was also a chance to meet other Directioners in person. Even people who couldn't go to concerts could still feel involved by watching videos that other fans posted afterward.</p>
+
+        <p>The excitement surrounding tours and performances was something that brought the community together. Although a lot of the fandom existed online, Directioner culture could also be found in everyday places. Fans talked about the band at school, listened to their albums with friends, decorated their bedrooms, and watched music videos together. Some people even made friendships because they happened to like the same band. You didn't necessarily have to attend a concert or have a popular fan account to feel included. Overall, I think Directioner culture was mainly about having a shared interest that brought people together. It gave fans a place to be excited about something without feeling like they had to hide it. It also encouraged creativity through writing, editing, and making fan content. While not every fan had the same experience, the community gave a lot of people something to look forward to and enjoy with others.</p>
+
+    </div>
+
+</div>
+
+    <div class="concert-memories">
+
+        <img class="concert-ticket"
+             src="images/concert-ticket3.jpg"
+             alt="One Direction concert ticket">
+
+        <figure class="polaroid concert-polaroid">
+
+    <img src="images/concert-photo.jpg"
+         alt="One Direction concert">
+
+    <figcaption>A night to remember.</figcaption>
+
+</figure>
+
+    </div>
+
+</section>
+        
+        
+    </section>
+
+    <audio id="song-player"></audio>
+
+    <section class="starter-pack">
+
+    <h2>Directioner Starter Pack</h2>
+
+    <ul>
+        <li>A bedroom covered in posters</li>
+        <li>A dedicated fan account</li>
+        <li>A collection of 1D merch</li>
+        <li>Every song lyric memorized</li>
+        <li>Staying up for new music releases</li>
+        <li>Watching the video diaries on repeat</li>
+    </ul>
+
+</section>
+    
+</main>
+
+     <footer class="zine-footer">
+    <p>Makenzie Black &bull; One Direction Zine</p>
+        </footer>
+    
+    
+    
+    
+    
+    </body>
+</html>
